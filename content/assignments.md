@@ -33,7 +33,7 @@ See the [final project overview](./assignments/final-project.md) for all deadlin
 - [**F4:** Alpha checkpoint](./assignments/f4.md)
 - [**F5:** Beta checkpoint](./assignments/f5.md)
 - [**F6:** User testing](./assignments/f6.md)
-- [**F7:** Full demo and project report](./assignments/f7.md)
+- [**F7:** Final report and reflection](./assignments/f7.md)
 
 **Project Fair**: December 9
 

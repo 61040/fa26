@@ -45,4 +45,4 @@ title: Schedule
 | Wed Nov 25 |
 | Wed Dec 2 | | [F5: Beta](./assignments/f5.md)
 | Mon Dec 7 | | [F6: User Testing](./assignments/f6.md)
-| Wed Dec 9 | **Project Fair** | [F7: Final demo and Report](./assignments/f7.md)
+| Wed Dec 9 | **Project Fair** | [F7: Final report and reflection](./assignments/f7.md)
