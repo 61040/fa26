@@ -17,7 +17,7 @@ deadlines:
   - { label: "F4: Alpha checkpoint", due: "Mon, Nov 23", note: "First running version of app", page: f4 }
   - { label: "F5: Beta checkpoint", due: "Wed, Dec 2", note: "Near complete running version of app", page: f5 }
   - { label: "F6: User testing", due: "Mon, Dec 7", note: "Testing completed", page: f6 }
-  - { label: "F7: Full demo and project report", due: "Wed, Dec 9", note: "Demo and final deliverables", page: f7 }
+  - { label: "F7: Final report and reflection", due: "Wed, Dec 9", note: "Final deliverables", page: f7 }
 ---
 
 ## Overview
